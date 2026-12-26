@@ -4,13 +4,15 @@
 
 Schema-driven one-way sync of keyed records into a Google Sheets tab: pure diff plan with A1 ranges, typed cell serialisation and a port for the API.
 
+**You bring the Google client.** The package ships the `SheetsPort` protocol, not an adapter for the Google Sheets API.
+
 ## The Problem
 
 Teams typically push database rows into a spreadsheet by clearing and rewriting the whole tab. This approach destroys manual columns, burns API quota and risks formula injection if user text is interpreted as formulas. This library computes a minimal, deterministic update plan from a schema and applies it through a `SheetsPort`, keeping the core logic tested without Google.
 
 ## Installation
 
-`pip install sheets-sync` (Requires Python >= 3.10, no runtime dependencies).
+Not published to PyPI yet. Install it from GitHub: `pip install "git+https://github.com/Trysac/u153-sheets-sync"` (Requires Python >= 3.10, no runtime dependencies).
 
 ## Usage
 
